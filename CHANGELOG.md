@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.0](https://github.com/chawyehsu/volta/compare/v2.0.3...v2.1.0) (2026-11-15)
+
+
+### Features
+
+* add self-update command ([#108](https://github.com/chawyehsu/volta/issues/108)) ([c4e7d4b](https://github.com/chawyehsu/volta/commit/c4e7d4b45267e7525502ff0b5c9cceae8f787d12))
+* **self-update:** support updating to a specified version ([#124](https://github.com/chawyehsu/volta/issues/124)) ([2ff509f](https://github.com/chawyehsu/volta/commit/2ff509f5c5a88fea0c1cd3f5df736d661de6a800))
+* **shims:** create tool shims on demand during install and pin ([#125](https://github.com/chawyehsu/volta/issues/125)) ([3d40b1b](https://github.com/chawyehsu/volta/commit/3d40b1b7901221f7d7e5193099b55b1620a7396c))
+* support uninstalling tools ([#114](https://github.com/chawyehsu/volta/issues/114)) ([05fe410](https://github.com/chawyehsu/volta/commit/05fe4101c21fab1eb2b6d3a678bf87d1856e5002))
+
+
+### Bug Fixes
+
+* **pnpm:** fall back to .mjs launcher entrypoint when .cjs is absent ([#116](https://github.com/chawyehsu/volta/issues/116)) ([4c2f4e8](https://github.com/chawyehsu/volta/commit/4c2f4e843ec914d34e6622fa32e419736ace1743))
+
 ## [2.0.3](https://github.com/chawyehsu/volta/compare/v2.0.2...v2.0.3) (2026-06-03)
 
 
